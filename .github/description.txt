@@ -1,0 +1,1 @@
+Roblox Anti AFK 2026 - anti kick, auto rejoin and session keep-alive. Working - Luau script for any executor. v4.8.5 - updated 2026-12-18

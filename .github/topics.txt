@@ -1,0 +1,10 @@
+roblox-anti-afk
+anti-afk
+roblox-anti-kick
+roblox-auto-rejoin
+roblox-afk-script
+roblox-script
+roblox-lua
+luau-script
+roblox-anti-afk-2026
+lightweight
